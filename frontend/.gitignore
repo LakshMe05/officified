@@ -1,0 +1,7 @@
+build/ab18a81885813c1811278c5617475a6e/
+/build
+/android
+/ios
+.env
+/lib/config.dart
+*.key

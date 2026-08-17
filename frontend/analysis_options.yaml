@@ -1,0 +1,9 @@
+include: package:flutter_lints/flutter.yaml
+analyzer:
+  errors:
+    missing_required_param: error
+    invalid_override: error
+linter:
+  rules:
+    - avoid_print
+    - prefer_const_constructors

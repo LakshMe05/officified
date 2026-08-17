@@ -1,0 +1,9 @@
+[MASTER]
+ignore=tests
+disable=
+    C0114,  # Missing module docstring
+    W0613,   # Unused argument
+    R0903    # Too few public methods
+
+[FORMAT]
+max-line-length=120

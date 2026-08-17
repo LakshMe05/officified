@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: offease-backend
+    env: python
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port 10000
+    plan: free
+    envVars:
+      - key: SUPABASE_URL
+        value: your_supabase_url
+      - key: SUPABASE_KEY
+        value: your_supabase_anon_key
+
+  - type: static
+    name: offease-frontend
+    env: static
+    buildCommand: |
+      cd frontend
+      flutter build web
+    staticPublishPath: frontend/build/web
+    plan: free
